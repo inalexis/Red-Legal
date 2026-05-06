@@ -21,7 +21,7 @@
   --font-sans:  'Jost', system-ui, sans-serif;
 }
 
-/* ── RESET ── */
+/* ── Generales ── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { scroll-behavior: smooth; font-size: 16px; }
@@ -45,7 +45,7 @@ img { max-width: 100%; display: block; }
   padding: 0 2rem;
 }
 
-/* ── SECTION SHARED ── */
+/* ── SECTION  ── */
 .section { padding: 100px 0; }
 
 .section__header {
@@ -85,7 +85,7 @@ img { max-width: 100%; display: block; }
   margin: 0 auto;
 }
 
-/* ── BUTTONS ── */
+/* ── BOTONES ── */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -206,7 +206,7 @@ img { max-width: 100%; display: block; }
   transition: var(--transition);
 }
 
-/* Mobile Menu */
+/* Menu celular*/
 .mobile-menu {
   position: fixed;
   top: 0; right: 0;
@@ -366,7 +366,7 @@ img { max-width: 100%; display: block; }
 }
 
 /* ════════════════════════════
-   SERVICES
+   SERVICIOS
 ════════════════════════════ */
 .services { background: var(--bg-dark); }
 
@@ -446,7 +446,7 @@ img { max-width: 100%; display: block; }
 .service-card__link:hover { text-decoration: underline; }
 
 /* ════════════════════════════
-   MARKET / LAWYERS
+   MERCADO DE ABOGADOS
 ════════════════════════════ */
 .market { background: var(--bg); }
 
@@ -606,7 +606,7 @@ img { max-width: 100%; display: block; }
 }
 
 /* ════════════════════════════
-   POST CASE
+   PUBLICAR CASO
 ════════════════════════════ */
 .post-case { background: var(--bg-dark); }
 
