@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Red Legal</title>
+  <link rel="icon" type="image/png" href="./Style/logo dorado pequeño.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./Style/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#inicio" class="nav__logo"><img src="./Style/logo dorado pequeño.png" alt="Red Legal Logo" class="nav__logo-img" />Red<span>Legal</span></a>
+    <ul class="nav__links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#mercado">Abogados</a></li>
+      <li><a href="#trabaja">Publica tu Caso</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contacto" class="nav__cta">Consulta Gratis</a></li>
+    </ul>
+    <button class="nav__burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#servicios" class="mobile-link">Servicios</a></li>
+      <li><a href="#mercado" class="mobile-link">Abogados</a></li>
+      <li><a href="#trabaja" class="mobile-link">Publica tu Caso</a></li>
+      <li><a href="#blog" class="mobile-link">Blog</a></li>
+      <li><a href="#contacto" class="mobile-link">Consulta Gratis</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Derecho · Tecnología · Acceso</p>
+      <h1 class="hero__title">Justicia al<br><em>alcance</em> de todos.</h1>
+      <p class="hero__subtitle">Conectamos personas y empresas con los mejores abogados. Asesoría legal inteligente, transparente y sin complicaciones.</p>
+      <div class="hero__actions">
+        <a href="#servicios" class="btn btn--primary">Ver Servicios</a>
+        <a href="#mercado" class="btn btn--ghost">Encontrar Abogado</a>
+      </div>
+    </div>
+    <div class="hero__badge">
+      <span>Abogados verificados</span>
+      <span class="hero__badge-divider">·</span>
+      <span>Consulta en 24h</span>
+    </div>
+    <div class="hero__scroll">
+      <span>Explorar</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section services" id="servicios">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">Lo que ofrecemos</p>
+        <h2 class="section__title">Nuestros <em>Servicios</em></h2>
+        <p class="section__subtitle">Cobertura jurídica integral para personas y empresas, con abogados especializados en cada área.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="service-card" data-index="01">
+          <div class="service-card__icon">⚖️</div>
+          <h3 class="service-card__title">Derecho Mercantil</h3>
+          <ul class="service-card__list">
+            <li>Constitución de sociedades y empresas</li>
+            <li>Contratos comerciales y mercantiles</li>
+            <li>Fusiones, adquisiciones y due diligence</li>
+            <li>Gobierno corporativo y compliance</li>
+            <li>Resolución de conflictos entre socios</li>
+          </ul>
+          <a href="#contacto" class="service-card__link">Consultar →</a>
+        </div>
+
+        <div class="service-card" data-index="02">
+          <div class="service-card__icon">🏠</div>
+          <h3 class="service-card__title">Derecho Inmobiliario</h3>
+          <ul class="service-card__list">
+            <li>Compraventa de bienes inmuebles</li>
+            <li>Contratos de arrendamiento</li>
+            <li>Trámites registrales y notariales</li>
+            <li>Servidumbres y derechos reales</li>
+            <li>Desahucios y recuperación de inmuebles</li>
+          </ul>
+          <a href="#contacto" class="service-card__link">Consultar →</a>
+        </div>
+
+        <div class="service-card" data-index="03">
+          <div class="service-card__icon">👨‍👩‍👧</div>
+          <h3 class="service-card__title">Derecho de Familia</h3>
+          <ul class="service-card__list">
+            <li>Divorcios y separaciones legales</li>
+            <li>Custodia y régimen de visitas</li>
+            <li>Pensiones alimenticias</li>
+            <li>Adopciones y tutelas</li>
+            <li>Sucesiones y herencias</li>
+          </ul>
+          <a href="#contacto" class="service-card__link">Consultar →</a>
+        </div>
+
+        <div class="service-card" data-index="04">
+          <div class="service-card__icon">💼</div>
+          <h3 class="service-card__title">Derecho Laboral</h3>
+          <ul class="service-card__list">
+            <li>Contratos de trabajo y finiquitos</li>
+            <li>Despidos injustificados y demandas</li>
+            <li>Acoso y discriminación laboral</li>
+            <li>Seguridad social e IHSS</li>
+            <li>Negociación colectiva y sindicatos</li>
+          </ul>
+          <a href="#contacto" class="service-card__link">Consultar →</a>
+        </div>
+
+        <div class="service-card" data-index="05">
+          <div class="service-card__icon">🛡️</div>
+          <h3 class="service-card__title">Derecho Penal</h3>
+          <ul class="service-card__list">
+            <li>Defensa penal en todas las instancias</li>
+            <li>Medidas cautelares y libertad provisional</li>
+            <li>Delitos económicos y fraudes</li>
+            <li>Violencia doméstica y delitos sexuales</li>
+            <li>Apelaciones y recursos de casación</li>
+          </ul>
+          <a href="#contacto" class="service-card__link">Consultar →</a>
+        </div>
+
+        <div class="service-card" data-index="06">
+          <div class="service-card__icon">💻</div>
+          <h3 class="service-card__title">Derecho Digital & IP</h3>
+          <ul class="service-card__list">
+            <li>Protección de marcas y patentes</li>
+            <li>Derechos de autor y propiedad intelectual</li>
+            <li>Contratos tecnológicos y SaaS</li>
+            <li>Privacidad de datos (GDPR / local)</li>
+            <li>Ciberdelitos y fraudes en línea</li>
+          </ul>
+          <a href="#contacto" class="service-card__link">Consultar →</a>
+        </div>
+
+        <div class="service-card" data-index="07">
+          <div class="service-card__icon">🌿</div>
+          <h3 class="service-card__title">Derecho Tributario</h3>
+          <ul class="service-card__list">
+            <li>Planificación fiscal y optimización</li>
+            <li>Defensa ante auditorías del SAR</li>
+            <li>Impugnaciones y recursos tributarios</li>
+            <li>Estructuras fiscales para empresas</li>
+            <li>Asesoría en impuestos internacionales</li>
+          </ul>
+          <a href="#contacto" class="service-card__link">Consultar →</a>
+        </div>
+
+        <div class="service-card" data-index="08">
+          <div class="service-card__icon">🤝</div>
+          <h3 class="service-card__title">Transformación Digital</h3>
+          <ul class="service-card__list">
+            <li>Automatización de Procesos</li>
+            <li>Creación de presencia digital</li>
+            <li>Mercado Laboral para abogados</li>
+            <li>Consultoría en tecnología legal</li>
+            <li>Capacitaciones a equipos y Ciberseguridad</li>
+          </ul>
+          <a href="#contacto" class="service-card__link">Consultar →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MERCADO DE ABOGADOS -->
+  <section class="section market" id="mercado">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">Nuestro equipo</p>
+        <h2 class="section__title">Abogados <em>Verificados</em></h2>
+        <p class="section__subtitle">Cada profesional ha sido evaluado y certificado. Elige al experto ideal para tu caso.</p>
+      </div>
+
+      <div class="market__filters">
+        <button class="filter-btn filter-btn--active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="corporativo">Corporativo</button>
+        <button class="filter-btn" data-filter="familiar">Familiar</button>
+        <button class="filter-btn" data-filter="penal">Penal</button>
+        <button class="filter-btn" data-filter="laboral">Laboral</button>
+        <button class="filter-btn" data-filter="inmobiliario">Inmobiliario</button>
+      </div>
+
+      <div class="lawyers__grid">
+
+        <article class="lawyer-card" data-specialty="corporativo">
+          <div class="lawyer-card__header">
+            <div class="lawyer-card__avatar" style="background:linear-gradient(135deg,#27548A,#DDA853)">A</div>
+            <div class="lawyer-card__title-block">
+              <h3 class="lawyer-card__name">Abg. Kevin Morales</h3>
+              <p class="lawyer-card__specialty">Derecho Corporativo</p>
+            </div>
+            <span class="lawyer-card__badge">Disponible</span>
+          </div>
+          <div class="lawyer-card__meta">
+            <span>12 años exp.</span>
+            <span class="dot">·</span>
+            <span class="lawyer-card__rating">★ 5.0 </span>
+          </div>
+          <p class="lawyer-card__bio">Especialista en constitución de empresas, contratos mercantiles y derecho corporativo internacional. Experiencia con startups y multinacionales.</p>
+          <div class="lawyer-card__tags">
+            <span class="tag">Corporativo</span>
+            <span class="tag">Startups</span>
+            <span class="tag">Contratos</span>
+          </div>
+          <a href="#contacto" class="lawyer-card__cta">Contactar</a>
+        </article>
+
+        <article class="lawyer-card" data-specialty="familiar">
+          <div class="lawyer-card__header">
+            <div class="lawyer-card__avatar" style="background:linear-gradient(135deg,#DDA853,#183B4E)">B</div>
+            <div class="lawyer-card__title-block">
+              <h3 class="lawyer-card__name">Abg. Jeffry Alexander</h3>
+              <p class="lawyer-card__specialty">Derecho de Familia</p>
+            </div>
+            <span class="lawyer-card__badge">Disponible</span>
+          </div>
+          <div class="lawyer-card__meta">
+            <span>8 años exp.</span>
+            <span class="dot">·</span>
+            <span>Fallas por acoso laboral</span>
+            <span class="lawyer-card__rating">★ 1.8</span>
+          </div>
+          <p class="lawyer-card__bio">Comprometido con la protección de la familia. Especialización en divorcios, custodia, pensiones y herencias con enfoque empático.</p>
+          <div class="lawyer-card__tags">
+            <span class="tag">Familia</span>
+            <span class="tag">Divorcios</span>
+            <span class="tag">Custodia</span>
+          </div>
+          <a href="#contacto" class="lawyer-card__cta">Contactar</a>
+        </article>
+
+        <article class="lawyer-card" data-specialty="penal">
+          <div class="lawyer-card__header">
+            <div class="lawyer-card__avatar" style="background:linear-gradient(135deg,#183B4E,#27548A)">W</div>
+            <div class="lawyer-card__title-block">
+              <h3 class="lawyer-card__name">Abg. Wilson Alexander</h3>
+              <p class="lawyer-card__specialty">Derecho Penal</p>
+            </div>
+            <span class="lawyer-card__badge lawyer-card__badge--busy">Ocupado</span>
+          </div>
+          <div class="lawyer-card__meta">
+            <span>15 años exp.</span>
+            <span class="dot">·</span>
+            <span class="lawyer-card__rating">★ 5.0</span>
+          </div>
+          <p class="lawyer-card__bio">Defensor penal con trayectoria en casos de alto perfil. Experto en recursos de casación, amparo y derechos constitucionales.</p>
+          <div class="lawyer-card__tags">
+            <span class="tag">Penal</span>
+            <span class="tag">Defensa</span>
+            <span class="tag">Amparo</span>
+          </div>
+          <a href="#contacto" class="lawyer-card__cta">Contactar</a>
+        </article>
+
+        <article class="lawyer-card" data-specialty="laboral">
+          <div class="lawyer-card__header">
+            <div class="lawyer-card__avatar" style="background:linear-gradient(135deg,#27548A,#183B4E)">D</div>
+            <div class="lawyer-card__title-block">
+              <h3 class="lawyer-card__name">Abg. [Nombre Apellido]</h3>
+              <p class="lawyer-card__specialty">Derecho Laboral</p>
+            </div>
+            <span class="lawyer-card__badge">Disponible</span>
+          </div>
+          <div class="lawyer-card__meta">
+            <span>10 años exp.</span>
+            <span class="dot">·</span>
+            <span class="lawyer-card__rating">★ 4.7</span>
+          </div>
+          <p class="lawyer-card__bio">Asesoría integral en relaciones laborales. Negociación de contratos, despidos y conflictos colectivos para empresas y trabajadores.</p>
+          <div class="lawyer-card__tags">
+            <span class="tag">Laboral</span>
+            <span class="tag">Empresas</span>
+            <span class="tag">Despidos</span>
+          </div>
+          <a href="#contacto" class="lawyer-card__cta">Contactar</a>
+        </article>
+
+        <article class="lawyer-card" data-specialty="inmobiliario">
+          <div class="lawyer-card__header">
+            <div class="lawyer-card__avatar" style="background:linear-gradient(135deg,#DDA853,#27548A)">E</div>
+            <div class="lawyer-card__title-block">
+              <h3 class="lawyer-card__name">Abg. [Nombre Apellido]</h3>
+              <p class="lawyer-card__specialty">Derecho Inmobiliario</p>
+            </div>
+            <span class="lawyer-card__badge">Disponible</span>
+          </div>
+          <div class="lawyer-card__meta">
+            <span>7 años exp.</span>
+            <span class="dot">·</span>
+            <span class="lawyer-card__rating">★ 4.9</span>
+          </div>
+          <p class="lawyer-card__bio">Especialista en transacciones inmobiliarias, registro de propiedades y resolución de conflictos sobre bienes raíces.</p>
+          <div class="lawyer-card__tags">
+            <span class="tag">Inmobiliario</span>
+            <span class="tag">Registro</span>
+            <span class="tag">Contratos</span>
+          </div>
+          <a href="#contacto" class="lawyer-card__cta">Contactar</a>
+        </article>
+
+        <article class="lawyer-card" data-specialty="corporativo">
+          <div class="lawyer-card__header">
+            <div class="lawyer-card__avatar" style="background:linear-gradient(135deg,#183B4E,#DDA853)">F</div>
+            <div class="lawyer-card__title-block">
+              <h3 class="lawyer-card__name">Abg. Ariel Rodriguez</h3>
+              <p class="lawyer-card__specialty">Derecho Tributario</p>
+            </div>
+            <span class="lawyer-card__badge">Disponible</span>
+          </div>
+          <div class="lawyer-card__meta">
+            <span>9 años exp.</span>
+            <span class="dot">·</span>
+            <span class="lawyer-card__rating">★</span>
+          </div>
+          <p class="lawyer-card__bio">Asesor tributario para empresas locales y multinacionales. Defensa ante el SAR y planificación fiscal eficiente y transparente.</p>
+          <div class="lawyer-card__tags">
+            <span class="tag">Tributario</span>
+            <span class="tag">SAR</span>
+            <span class="tag">Fiscal</span>
+          </div>
+          <a href="#contacto" class="lawyer-card__cta">Contactar</a>
+        </article>
+
+      </div>
+
+      <div class="market__cta-row">
+        <a href="#contacto" class="btn btn--outline-gold">¿Eres abogado? Únete a la plataforma →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICA TU CASO -->
+  <section class="section post-case" id="trabaja">
+    <div class="container">
+      <div class="post-case__inner">
+        <div class="post-case__text">
+          <p class="section__eyebrow">Para usuarios</p>
+          <h2 class="section__title">Publica tu <em>Caso</em></h2>
+          <p class="section__subtitle">¿No sabes qué abogado necesitas? Describe tu situación y los profesionales adecuados se pondrán en contacto contigo.</p>
+          <ul class="post-case__steps">
+            <li><span class="step-num">01</span><span>Describe brevemente tu caso o necesidad legal</span></li>
+            <li><span class="step-num">02</span><span>Nuestro equipo evalúa y clasifica tu solicitud</span></li>
+            <li><span class="step-num">03</span><span>Abogados especializados te contactan con propuesta</span></li>
+            <li><span class="step-num">04</span><span>Elige al profesional que mejor se adapte a ti</span></li>
+          </ul>
+        </div>
+        <div class="post-case__form-wrap">
+          <form class="case-form" id="caseForm">
+            <h3 class="case-form__title">Publica tu caso</h3>
+            <div class="form-group">
+              <label for="caseName">Nombre completo</label>
+              <input type="text" id="caseName" placeholder="Tu nombre" />
+            </div>
+            <div class="form-group">
+              <label for="caseEmail">Correo electrónico</label>
+              <input type="email" id="caseEmail" placeholder="correo@ejemplo.com" />
+            </div>
+            <div class="form-group">
+              <label for="caseArea">Área legal</label>
+              <select id="caseArea">
+                <option value="">Selecciona un área</option>
+                <option>Derecho Corporativo</option>
+                <option>Derecho Familiar</option>
+                <option>Derecho Laboral</option>
+                <option>Derecho Penal</option>
+                <option>Derecho Inmobiliario</option>
+                <option>Derecho Tributario</option>
+                <option>Mediación & Arbitraje</option>
+                <option>Derecho Digital & IP</option>
+                <option>No estoy seguro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="caseDesc">Describe tu caso</label>
+              <textarea id="caseDesc" rows="4" placeholder="Explica brevemente tu situación legal..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Publicar Caso</button>
+            <p class="case-form__note">🔒 Información tratada con absoluta confidencialidad.</p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Casos Abiertos -->
+      <div class="open-cases">
+        <h3 class="open-cases__title">Casos abiertos <span class="open-cases__count">— esperando abogado</span></h3>
+        <div class="open-cases__list">
+
+          <div class="case-item">
+            <span class="case-item__area">Laboral</span>
+            <div class="case-item__body">
+              <h4>Despido injustificado tras 6 años de servicio</h4>
+              <p>Busco asesoría para presentar demanda laboral. Tengo documentos pero no sé por dónde empezar.</p>
+            </div>
+            <div class="case-item__footer">
+              <span>Tegucigalpa · Hace 2 días</span>
+              <a href="#contacto" class="btn btn--ghost btn--sm">Aplicar →</a>
+            </div>
+          </div>
+
+          <div class="case-item">
+            <span class="case-item__area">Familiar</span>
+            <div class="case-item__body">
+              <h4>Acuerdo de custodia compartida</h4>
+              <p>Proceso de divorcio de mutuo acuerdo, necesito definir custodia y pensión para dos hijos menores.</p>
+            </div>
+            <div class="case-item__footer">
+              <span>San Pedro Sula · Hace 3 días</span>
+              <a href="#contacto" class="btn btn--ghost btn--sm">Aplicar →</a>
+            </div>
+          </div>
+
+          <div class="case-item">
+            <span class="case-item__area">Corporativo</span>
+            <div class="case-item__body">
+              <h4>Constitución de sociedad de responsabilidad limitada</h4>
+              <p>Startup de 3 socios, necesitamos constituir correctamente la empresa y definir pacto de socios.</p>
+            </div>
+            <div class="case-item__footer">
+              <span>Tegucigalpa · Hace 5 días</span>
+              <a href="#contacto" class="btn btn--ghost btn--sm">Aplicar →</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="section blog" id="blog">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">Conocimiento legal</p>
+        <h2 class="section__title">Blog <em>Jurídico</em></h2>
+        <p class="section__subtitle">Artículos, guías y análisis legales escritos por nuestros abogados. Derecho explicado para todos.</p>
+      </div>
+
+      <div class="blog__featured">
+        <article class="blog-featured-card">
+          <div class="blog-featured-card__img">
+            <div class="blog-placeholder blog-placeholder--lg">
+              <span>⚖️</span>
+            </div>
+            <span class="blog-cat">Corporativo</span>
+          </div>
+          <div class="blog-featured-card__content">
+            <p class="blog-date">15 Abril, 2025</p>
+            <h2 class="blog-featured-card__title">¿Qué tipo de sociedad debo constituir para mi startup en Honduras?</h2>
+            <p class="blog-featured-card__excerpt">Elegir la estructura jurídica correcta puede marcar la diferencia entre el éxito y problemas legales costosos. Analizamos las opciones disponibles bajo la legislación hondureña vigente y los pasos para comenzar.</p>
+            <a href="#" class="blog-read-more">Leer artículo completo →</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="blog__grid">
+
+        <article class="blog-card">
+          <div class="blog-card__img">
+            <div class="blog-placeholder"><span>💼</span></div>
+            <span class="blog-cat">Laboral</span>
+          </div>
+          <div class="blog-card__content">
+            <p class="blog-date">10 Abril, 2025</p>
+            <h3 class="blog-card__title">Derechos del trabajador ante un despido en Honduras</h3>
+            <p class="blog-card__excerpt">Guía práctica sobre prestaciones, plazos y procedimientos ante un cese laboral inesperado.</p>
+            <a href="#" class="blog-read-more">Leer →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-card__img">
+            <div class="blog-placeholder"><span>👨‍👩‍👧</span></div>
+            <span class="blog-cat">Familiar</span>
+          </div>
+          <div class="blog-card__content">
+            <p class="blog-date">5 Abril, 2025</p>
+            <h3 class="blog-card__title">Herencias sin testamento: lo que debes saber</h3>
+            <p class="blog-card__excerpt">El proceso de sucesión intestada y cómo proteger el patrimonio familiar ante la ley.</p>
+            <a href="#" class="blog-read-more">Leer →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-card__img">
+            <div class="blog-placeholder"><span>💻</span></div>
+            <span class="blog-cat">Digital</span>
+          </div>
+          <div class="blog-card__content">
+            <p class="blog-date">1 Abril, 2025</p>
+            <h3 class="blog-card__title">Cómo proteger tu marca en el entorno digital</h3>
+            <p class="blog-card__excerpt">Registro de marcas, derechos de autor y protección ante infracciones en línea.</p>
+            <a href="#" class="blog-read-more">Leer →</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-card__img">
+            <div class="blog-placeholder"><span>🌿</span></div>
+            <span class="blog-cat">Tributario</span>
+          </div>
+          <div class="blog-card__content">
+            <p class="blog-date">25 Marzo, 2025</p>
+            <h3 class="blog-card__title">Obligaciones fiscales para empresas nuevas en 2025</h3>
+            <p class="blog-card__excerpt">Todo sobre ISR, SAR y declaraciones tributarias al iniciar operaciones comerciales.</p>
+            <a href="#" class="blog-read-more">Leer →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="blog__cta-row">
+        <a href="#" class="btn btn--ghost">Ver todos los artículos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat-item">
+          <span class="stat-item__num">200<em>+</em></span>
+          <span class="stat-item__label">Abogados verificados</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__num">1,500<em>+</em></span>
+          <span class="stat-item__label">Casos resueltos</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__num">24h</span>
+          <span class="stat-item__label">Tiempo de respuesta</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__num">98<em>%</em></span>
+          <span class="stat-item__label">Clientes satisfechos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section contact" id="contacto">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__text">
+          <p class="section__eyebrow">Estamos aquí</p>
+          <h2 class="section__title">Habla con un<br><em>experto</em> hoy</h2>
+          <p class="section__subtitle">La primera consulta es completamente gratuita. Cuéntanos tu situación y te orientamos sin compromiso.</p>
+          <div class="contact__info">
+            <div class="contact__info-item">
+              <span class="contact__info-icon">📧</span>
+              <span>redlegal@gmail.com</span>
+            </div>
+            <div class="contact__info-item">
+              <span class="contact__info-icon">📞</span>
+              <span>+504 98335285</span>
+            </div>
+            <div class="contact__info-item">
+              <span class="contact__info-icon">📍</span>
+              <span>Tegucigalpa, Honduras</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cName">Nombre</label>
+              <input type="text" id="cName" placeholder="Tu nombre" />
+            </div>
+            <div class="form-group">
+              <label for="cEmail">Email</label>
+              <input type="email" id="cEmail" placeholder="correo@ejemplo.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cPhone">Teléfono (opcional)</label>
+            <input type="tel" id="cPhone" placeholder="+504" />
+          </div>
+          <div class="form-group">
+            <label for="cMsg">Mensaje</label>
+            <textarea id="cMsg" rows="4" placeholder="Cuéntanos brevemente tu situación..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#inicio" class="nav__logo footer__logo"><img src="./Style/logo dorado pequeño.png" alt="Red Legal Logo" class="nav__logo-img" />Red<span>Legal</span></a>
+          <p>Conectando personas con justicia. Soluciones legales inteligentes para Honduras y la región.</p>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col">
+            <h4>Servicios</h4>
+            <ul>
+              <li><a href="#servicios">Derecho Mercantil</a></li>
+              <li><a href="#servicios">Derecho Laboral</a></li>
+              <li><a href="#servicios">Derecho de Familia</a></li>
+              <li><a href="#servicios">Derecho Penal</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Plataforma</h4>
+            <ul>
+              <li><a href="#mercado">Directorio de Abogados</a></li>
+              <li><a href="#trabaja">Publica tu Caso</a></li>
+              <li><a href="#blog">Blog Jurídico</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#">Términos de uso</a></li>
+              <li><a href="#">Privacidad</a></li>
+              <li><a href="#">Código ético</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Red Legal. Todos los derechos reservados.</p>
+        <p>Powered by: Talos Studios</p>
+        <p>Diseñado para modernizar el acceso a la justicia.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
